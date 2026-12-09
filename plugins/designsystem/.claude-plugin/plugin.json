@@ -1,0 +1,19 @@
+{
+  "name": "designsystem-by-pugi",
+  "version": "0.2.0",
+  "description": "Read the colours, type and components of a public website and get them as a design system file.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "design system",
+    "website styles",
+    "typography"
+  ],
+  "license": "MIT"
+}

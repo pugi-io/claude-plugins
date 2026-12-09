@@ -1,0 +1,19 @@
+{
+  "name": "repo-by-pugi",
+  "version": "0.2.0",
+  "description": "Check a public GitHub repository for leaked secrets, vulnerable dependencies and risky code, with file and line.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "repository security",
+    "github security",
+    "code scanning"
+  ],
+  "license": "MIT"
+}

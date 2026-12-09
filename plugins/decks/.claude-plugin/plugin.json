@@ -1,0 +1,19 @@
+{
+  "name": "decks-by-pugi",
+  "version": "0.2.0",
+  "description": "Turn a brief into a clean slide deck you can save as PDF, share by link and keep editing in Pugi Design.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "presentation",
+    "slides",
+    "pitch deck"
+  ],
+  "license": "MIT"
+}

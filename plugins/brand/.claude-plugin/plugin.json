@@ -1,0 +1,19 @@
+{
+  "name": "brand-by-pugi",
+  "version": "0.2.0",
+  "description": "Get a colour palette, a font pairing and usage rules for a brand, ready to use on a website.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "brand identity",
+    "color palette",
+    "font pairing"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "shop-by-pugi",
+  "version": "0.2.0",
+  "description": "Turn a list of products into a live shop page that takes orders, and read the orders in the chat.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "online shop",
+    "storefront",
+    "products"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "menu-by-pugi",
+  "version": "0.2.0",
+  "description": "Make a menu page for a cafe or restaurant, with a QR code for tables and orders for pickup.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "restaurant menu",
+    "food menu",
+    "qr menu"
+  ],
+  "license": "MIT"
+}

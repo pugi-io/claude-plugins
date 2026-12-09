@@ -1,0 +1,19 @@
+{
+  "name": "social-by-pugi",
+  "version": "0.2.0",
+  "description": "Ready-to-post images for social media: a post, a story, a carousel or an ad banner, in your brand colour.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "social media",
+    "post design",
+    "carousel"
+  ],
+  "license": "MIT"
+}

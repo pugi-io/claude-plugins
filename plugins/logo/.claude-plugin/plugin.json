@@ -1,0 +1,19 @@
+{
+  "name": "logo-by-pugi",
+  "version": "0.2.0",
+  "description": "Describe a business and get four logos to choose from, then refine the one you like.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "logo design",
+    "brand identity",
+    "logo maker"
+  ],
+  "license": "MIT"
+}

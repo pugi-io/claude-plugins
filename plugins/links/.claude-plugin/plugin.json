@@ -1,0 +1,19 @@
+{
+  "name": "links-by-pugi",
+  "version": "0.2.0",
+  "description": "Make one page with all your links, contacts and a QR code to share it.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "link in bio",
+    "landing page",
+    "links"
+  ],
+  "license": "MIT"
+}

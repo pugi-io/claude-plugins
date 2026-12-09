@@ -1,0 +1,19 @@
+{
+  "name": "invoice-by-pugi",
+  "version": "0.2.0",
+  "description": "Make an invoice with tax and totals, share it by link and save it as PDF.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "invoice",
+    "billing document",
+    "pdf invoice"
+  ],
+  "license": "MIT"
+}

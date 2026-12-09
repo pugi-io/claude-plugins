@@ -1,0 +1,19 @@
+{
+  "name": "templates-by-pugi",
+  "version": "0.2.0",
+  "description": "Find a ready website or app to start from, and open your own editable copy of it in Pugi.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "website templates",
+    "website design",
+    "starter sites"
+  ],
+  "license": "MIT"
+}

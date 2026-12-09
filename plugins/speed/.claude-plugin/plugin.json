@@ -1,0 +1,19 @@
+{
+  "name": "speed-by-pugi",
+  "version": "0.2.0",
+  "description": "Measure how fast a web page loads on a phone: Core Web Vitals, a score, and the top fixes with the time each would save.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "page speed",
+    "web performance",
+    "core web vitals"
+  ],
+  "license": "MIT"
+}

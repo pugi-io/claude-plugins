@@ -1,0 +1,19 @@
+{
+  "name": "booking-by-pugi",
+  "version": "0.2.0",
+  "description": "Make a booking page with your services and open times; people pick a time and you read the bookings in the chat.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "booking",
+    "appointments",
+    "scheduling"
+  ],
+  "license": "MIT"
+}

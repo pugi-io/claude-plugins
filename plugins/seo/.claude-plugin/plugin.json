@@ -1,0 +1,19 @@
+{
+  "name": "seo-by-pugi",
+  "version": "0.2.0",
+  "description": "See how search engines and AI assistants read a website: a score per section and the top five fixes.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "search engine optimization",
+    "technical seo",
+    "ai readiness"
+  ],
+  "license": "MIT"
+}

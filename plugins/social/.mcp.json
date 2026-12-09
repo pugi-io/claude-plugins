@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pugi-social": {
+      "type": "http",
+      "url": "https://api.pugi.io/api/agent/v1/mcp/p/social"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "domains-by-pugi",
+  "version": "0.2.0",
+  "description": "Find which domain names are still available for a business name, across common endings such as .com, .co and .io.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "domain search",
+    "domain availability",
+    "business names"
+  ],
+  "license": "MIT"
+}

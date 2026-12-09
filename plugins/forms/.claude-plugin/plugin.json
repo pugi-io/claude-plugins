@@ -1,0 +1,19 @@
+{
+  "name": "forms-by-pugi",
+  "version": "0.2.0",
+  "description": "Make a live page that collects sign-ups, RSVPs, requests, quotes or votes, and read the answers right in the chat.",
+  "author": {
+    "name": "Pugi Inc.",
+    "email": "support@pugi.io",
+    "url": "https://pugi.io"
+  },
+  "homepage": "https://pugi.io",
+  "privacyPolicyUrl": "https://pugi.io/privacy",
+  "keywords": [
+    "pugi",
+    "forms",
+    "form builder",
+    "responses"
+  ],
+  "license": "MIT"
+}
