@@ -1,5 +1,6 @@
 {
   "name": "social-by-pugi",
+  "displayName": "Social Post Maker by Pugi",
   "version": "0.2.0",
   "description": "Ready-to-post images for social media: a post, a story, a carousel or an ad banner, in your brand colour.",
   "author": {
@@ -15,5 +16,6 @@
     "post design",
     "carousel"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

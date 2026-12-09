@@ -1,5 +1,6 @@
 {
   "name": "menu-by-pugi",
+  "displayName": "Restaurant Menu Maker by Pugi",
   "version": "0.2.0",
   "description": "Make a menu page for a cafe or restaurant, with a QR code for tables and orders for pickup.",
   "author": {
@@ -15,5 +16,6 @@
     "food menu",
     "qr menu"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

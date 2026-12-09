@@ -1,5 +1,6 @@
 {
   "name": "designsystem-by-pugi",
+  "displayName": "Design System by Pugi",
   "version": "0.2.0",
   "description": "Read the colours, type and components of a public website and get them as a design system file.",
   "author": {
@@ -15,5 +16,6 @@
     "website styles",
     "typography"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

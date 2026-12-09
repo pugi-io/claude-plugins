@@ -1,5 +1,6 @@
 {
   "name": "seo-by-pugi",
+  "displayName": "SEO Checker by Pugi",
   "version": "0.2.0",
   "description": "See how search engines and AI assistants read a website: a score per section and the top five fixes.",
   "author": {
@@ -15,5 +16,6 @@
     "technical seo",
     "ai readiness"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

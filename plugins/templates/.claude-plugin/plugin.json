@@ -1,5 +1,6 @@
 {
   "name": "templates-by-pugi",
+  "displayName": "Website Templates by Pugi",
   "version": "0.2.0",
   "description": "Find a ready website or app to start from, and open your own editable copy of it in Pugi.",
   "author": {
@@ -15,5 +16,6 @@
     "website design",
     "starter sites"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

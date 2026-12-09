@@ -1,5 +1,6 @@
 {
   "name": "forms-by-pugi",
+  "displayName": "Form Maker by Pugi",
   "version": "0.2.0",
   "description": "Make a live page that collects sign-ups, RSVPs, requests, quotes or votes, and read the answers right in the chat.",
   "author": {
@@ -15,5 +16,6 @@
     "form builder",
     "responses"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

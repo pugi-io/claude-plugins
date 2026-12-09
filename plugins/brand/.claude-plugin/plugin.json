@@ -1,5 +1,6 @@
 {
   "name": "brand-by-pugi",
+  "displayName": "Brand Kit Generator by Pugi",
   "version": "0.2.0",
   "description": "Get a colour palette, a font pairing and usage rules for a brand, ready to use on a website.",
   "author": {
@@ -15,5 +16,6 @@
     "color palette",
     "font pairing"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

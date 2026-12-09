@@ -1,5 +1,6 @@
 {
   "name": "resume-by-pugi",
+  "displayName": "Resume Page Maker by Pugi",
   "version": "0.2.0",
   "description": "Turn your experience into a resume page you can share by link and save as PDF.",
   "author": {
@@ -15,5 +16,6 @@
     "cv",
     "resume page"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

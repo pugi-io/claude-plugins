@@ -1,5 +1,6 @@
 {
   "name": "logo-by-pugi",
+  "displayName": "Logo Maker by Pugi",
   "version": "0.2.0",
   "description": "Describe a business and get four logos to choose from, then refine the one you like.",
   "author": {
@@ -15,5 +16,6 @@
     "brand identity",
     "logo maker"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

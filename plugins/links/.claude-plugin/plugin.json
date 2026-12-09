@@ -1,5 +1,6 @@
 {
   "name": "links-by-pugi",
+  "displayName": "Link in Bio Maker by Pugi",
   "version": "0.2.0",
   "description": "Make one page with all your links, contacts and a QR code to share it.",
   "author": {
@@ -15,5 +16,6 @@
     "landing page",
     "links"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

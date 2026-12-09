@@ -1,5 +1,6 @@
 {
   "name": "decks-by-pugi",
+  "displayName": "Presentation Maker by Pugi",
   "version": "0.2.0",
   "description": "Turn a brief into a clean slide deck you can save as PDF, share by link and keep editing in Pugi Design.",
   "author": {
@@ -15,5 +16,6 @@
     "slides",
     "pitch deck"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

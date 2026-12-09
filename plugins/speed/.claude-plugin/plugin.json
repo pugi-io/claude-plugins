@@ -1,5 +1,6 @@
 {
   "name": "speed-by-pugi",
+  "displayName": "Page Speed Checker by Pugi",
   "version": "0.2.0",
   "description": "Measure how fast a web page loads on a phone: Core Web Vitals, a score, and the top fixes with the time each would save.",
   "author": {
@@ -15,5 +16,6 @@
     "web performance",
     "core web vitals"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

@@ -1,5 +1,6 @@
 {
   "name": "invoice-by-pugi",
+  "displayName": "Invoice Maker by Pugi",
   "version": "0.2.0",
   "description": "Make an invoice with tax and totals, share it by link and save it as PDF.",
   "author": {
@@ -15,5 +16,6 @@
     "billing document",
     "pdf invoice"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }

@@ -1,5 +1,6 @@
 {
   "name": "domains-by-pugi",
+  "displayName": "Domain Finder by Pugi",
   "version": "0.2.0",
   "description": "Find which domain names are still available for a business name, across common endings such as .com, .co and .io.",
   "author": {
@@ -15,5 +16,6 @@
     "domain availability",
     "business names"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/pugi-io/claude-plugins"
 }
