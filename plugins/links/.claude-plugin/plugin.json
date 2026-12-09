@@ -1,8 +1,8 @@
 {
   "name": "links-by-pugi",
   "displayName": "Link in Bio Maker by Pugi",
-  "version": "0.2.0",
-  "description": "Make one page with all your links, contacts and a QR code to share it.",
+  "version": "0.3.0",
+  "description": "Make one page with all your links, contacts and a QR code, shared by private link.",
   "author": {
     "name": "Pugi Inc.",
     "email": "support@pugi.io",
