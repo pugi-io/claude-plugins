@@ -1,8 +1,8 @@
 {
   "name": "booking-by-pugi",
   "displayName": "Booking Page Maker by Pugi",
-  "version": "0.2.0",
-  "description": "Make a booking page with your services and open times; people pick a time and you read the bookings in the chat.",
+  "version": "0.3.0",
+  "description": "Make a booking page with your services and open times, share it by private link; people pick a time and you read the bookings in the chat.",
   "author": {
     "name": "Pugi Inc.",
     "email": "support@pugi.io",

@@ -1,7 +1,7 @@
 {
   "name": "resume-by-pugi",
   "displayName": "Resume Page Maker by Pugi",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Turn your experience into a resume page you can share by link and save as PDF.",
   "author": {
     "name": "Pugi Inc.",

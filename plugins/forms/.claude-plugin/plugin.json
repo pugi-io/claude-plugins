@@ -1,8 +1,8 @@
 {
   "name": "forms-by-pugi",
   "displayName": "Form Maker by Pugi",
-  "version": "0.2.0",
-  "description": "Make a live page that collects sign-ups, RSVPs, requests, quotes or votes, and read the answers right in the chat.",
+  "version": "0.3.0",
+  "description": "Make a page that collects sign-ups, RSVPs, requests, quotes or votes, share it by private link, and read the answers right in the chat.",
   "author": {
     "name": "Pugi Inc.",
     "email": "support@pugi.io",

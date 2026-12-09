@@ -1,8 +1,8 @@
 {
   "name": "menu-by-pugi",
   "displayName": "Restaurant Menu Maker by Pugi",
-  "version": "0.2.0",
-  "description": "Make a menu page for a cafe or restaurant, with a QR code for tables and orders for pickup.",
+  "version": "0.3.0",
+  "description": "Make a menu page for a cafe or restaurant, shared by private link, with a QR code for tables and orders for pickup.",
   "author": {
     "name": "Pugi Inc.",
     "email": "support@pugi.io",
